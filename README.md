@@ -46,9 +46,7 @@ Please read the full description at [Syllabus website](https://newdoc.nccu.edu.t
 11. Regressions: [pdf](https://raw.githack.com/diengiau/dsml/main/Ch3_Linear_Regression.pdf), [Lab md](Ch3-linreg-lab.qmd)
     - Extension 1: calculate RSE manually [Lab md](Ch3-linreg-lab_Extension1.qmd)
     - Extension 2: resampling [Lab md](Ch5-resample-lab.qmd)
-12. Classification: [pdf](https://raw.githack.com/diengiau/dsml/main/Ch4_Classification.pdf), [Lab md](Ch4-classification-lab.qmd)
-
-[Recorded Video](https://www.dropbox.com/scl/fi/mbxhlqvag4n3bjgu8x8j6/Make-up-Week-14-Classifications-20261127_092415-Meeting-Recording.mp4?rlkey=wh0upp50w98ywr7a7fvhrxb0e&st=chncvblx&dl=0)
+12. Classification: [pdf](https://raw.githack.com/diengiau/dsml/main/Ch4_Classification.pdf), [Lab md](Ch4-classification-lab.qmd), [Recorded Video](https://www.dropbox.com/scl/fi/mbxhlqvag4n3bjgu8x8j6/Make-up-Week-14-Classifications-20261127_092415-Meeting-Recording.mp4?rlkey=wh0upp50w98ywr7a7fvhrxb0e&st=chncvblx&dl=0)
 
 ## FAQ
 
